@@ -1,0 +1,11 @@
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\bin\Debug\net9.0\PrimeService.deps.json
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\bin\Debug\net9.0\PrimeService.dll
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\bin\Debug\net9.0\PrimeService.pdb
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.GeneratedMSBuildEditorConfig.editorconfig
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.AssemblyInfoInputs.cache
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.AssemblyInfo.cs
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.csproj.CoreCompileInputs.cache
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.dll
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\refint\PrimeService.dll
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\PrimeService.pdb
+D:\BT_03_QAQC\unit-testing-using-mstest\PrimeService\obj\Debug\net9.0\ref\PrimeService.dll
